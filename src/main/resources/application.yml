@@ -1,0 +1,10 @@
+openai:
+  base-url: https://your-ai-provider-url
+  api-key: your-api-key-here
+
+ai:
+  model: qwen-vl-max
+  temperature: 1
+  top-p: 1
+  max-tokens: 150
+
